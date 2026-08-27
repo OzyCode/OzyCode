@@ -43,19 +43,6 @@ Software Engineer transitioning into SAP Consulting · S/4HANA · SAP Young Prof
 - 🎓 [**TutorMe**](https://github.com/OzyCode/SWE363_TutorMe) — Tutor-matching web app built for KFUPM students
 - 🐎 [**Horse Race Analytics**](https://github.com/OzyCode/ICS424_HorseRace) — Database design project (DDL/DML)
 
-### GitHub Stats
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=OzyCode&show_icons=true&theme=dark&hide_border=true&count_private=true">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=OzyCode&show_icons=true&theme=default&hide_border=true&count_private=true" alt="Osama's GitHub stats" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=OzyCode&layout=compact&theme=dark&hide_border=true">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OzyCode&layout=compact&theme=default&hide_border=true" alt="Top languages" />
-</picture>
-</div>
-
 ---
 
 <div align="center"><sub>Open to junior SAP consulting opportunities</sub></div>
